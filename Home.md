@@ -1,7 +1,7 @@
 # Welcome to the llm-axe documentation!
 This Wiki is meant to serve as the official documentation for llm-axe.
 
-**[Agent Functions Overview](https://github.com/emirsahin1/llm-axe/wiki/Agent-Functions-Overview)**
+**[Agent Functions Overview](https://github.com/emirsahin1/llm-axe/wiki/Agent%5CFunctions-Overview)**
 
 **[Utilities Overview](https://github.com/emirsahin1/llm-axe/wiki/Utilities-Overview)**
 
